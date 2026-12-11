@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bw1s8nanqudtw"]
+
+[ext_resource type="Script" uid="uid://dulkl28nldtpp" path="res://character stuff/character_2.gd" id="1_48jqg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qosno"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
+
+[node name="Character 2" type="CharacterBody2D" unique_id=1193953638]
+script = ExtResource("1_48jqg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1544920353]
+sprite_frames = SubResource("SpriteFrames_qosno")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=409022145]
+shape = SubResource("RectangleShape2D_sfpqe")

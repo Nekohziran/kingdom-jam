@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dyatjiiax0vx4"]
+
+[ext_resource type="Script" uid="uid://dikb4fj32184m" path="res://character stuff/character_1.gd" id="1_v3s2f"]
+[ext_resource type="Texture2D" uid="uid://dyj67apbxgecl" path="res://icon.svg" id="2_md01v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vl3lj"]
+size = Vector2(92, 93)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sfpqe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_md01v")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
+size = Vector2(126, 129)
+
+[node name="character 1" type="CharacterBody2D" unique_id=717314733]
+collision_layer = 3
+script = ExtResource("1_v3s2f")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1746180011]
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1339262406]
+position = Vector2(5, 7.5)
+shape = SubResource("RectangleShape2D_vl3lj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=42875086]
+sprite_frames = SubResource("SpriteFrames_sfpqe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1045071322]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_sfpqe")

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://v2k4byljlclk"]
+
+[ext_resource type="Texture2D" uid="uid://c3wfwranljhy6" path="res://sprites/chunk_1_smaller.png" id="1_yh8r4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
+size = Vector2(1153, 243)
+
+[node name="ground" type="StaticBody2D" unique_id=1731562475]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1965651532]
+position = Vector2(566.5, 111.5)
+shape = SubResource("RectangleShape2D_sfpqe")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1571106960]
+position = Vector2(579, 109)
+scale = Vector2(3.2320936, 1)
+texture = ExtResource("1_yh8r4")

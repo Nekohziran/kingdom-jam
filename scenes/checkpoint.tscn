@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://dvokd5b6xex3x"]
+
+[ext_resource type="Texture2D" uid="uid://bfqeyvttqwjmq" path="res://sprites/torch_sonuk2.png" id="1_aaln5"]
+[ext_resource type="Script" uid="uid://dkdf03650eumh" path="res://scenes/checkpoint.gd" id="1_fk6k2"]
+[ext_resource type="Texture2D" uid="uid://dv3s14pmjpgdv" path="res://sprites/torch animation_0000.png" id="2_fk6k2"]
+[ext_resource type="Texture2D" uid="uid://lyp8xn6mbsi3" path="res://sprites/torch animation_0001.png" id="3_vl3lj"]
+[ext_resource type="Texture2D" uid="uid://co3knufrhgojg" path="res://sprites/torch animation_0002.png" id="4_tpdg5"]
+[ext_resource type="Texture2D" uid="uid://cc8ef1ofkijp8" path="res://sprites/torch animation_0003.png" id="5_u21k5"]
+[ext_resource type="Texture2D" uid="uid://kbs06kdn458v" path="res://sprites/torch animation_0004.png" id="6_gowpi"]
+[ext_resource type="Texture2D" uid="uid://b616h2r5fho13" path="res://sprites/torch animation_0005.png" id="7_gc1ia"]
+[ext_resource type="Texture2D" uid="uid://ddj4shrqyin77" path="res://sprites/torch animation_0006.png" id="8_8w4c1"]
+[ext_resource type="Texture2D" uid="uid://bb46kfqug4oa4" path="res://sprites/torch animation_0007.png" id="9_5glvl"]
+[ext_resource type="Texture2D" uid="uid://dt0fsqiuspord" path="res://sprites/torch animation_0008.png" id="10_wyayl"]
+[ext_resource type="Texture2D" uid="uid://d2vlgf8l4h1a0" path="res://sprites/torch animation_0010.png" id="11_326o6"]
+[ext_resource type="Texture2D" uid="uid://bvh50ldlhc8k8" path="res://sprites/torch animation_0011.png" id="12_5ygah"]
+[ext_resource type="Texture2D" uid="uid://nvxk0nluidmp" path="res://sprites/torch animation_0012.png" id="13_hqlns"]
+[ext_resource type="Texture2D" uid="uid://bjhig10vmc0em" path="res://sprites/torch animation_0013.png" id="14_psd5a"]
+[ext_resource type="Texture2D" uid="uid://t3dcl2x2ukkr" path="res://sprites/torch animation_0014.png" id="15_axk4k"]
+[ext_resource type="Texture2D" uid="uid://cl7lcap7ky1dg" path="res://sprites/torch animation_0015.png" id="16_lvyex"]
+[ext_resource type="Texture2D" uid="uid://c4d2thpwg6lfo" path="res://sprites/torch animation_0016.png" id="17_75f6u"]
+[ext_resource type="Texture2D" uid="uid://4qs1su3d47qc" path="res://sprites/torch animation_0017.png" id="18_8bi8c"]
+[ext_resource type="Texture2D" uid="uid://ba1xv8prr76qj" path="res://sprites/torch animation_0018.png" id="19_r1kaj"]
+[ext_resource type="Texture2D" uid="uid://ch1tsotbxgnfi" path="res://sprites/torch animation_0019.png" id="20_j5l5w"]
+[ext_resource type="Texture2D" uid="uid://cybtwjlk4655y" path="res://sprites/torch animation_0020.png" id="21_kbf4l"]
+[ext_resource type="Texture2D" uid="uid://bft03hbsyih10" path="res://sprites/torch animation_0021.png" id="22_fxwnl"]
+[ext_resource type="Texture2D" uid="uid://b7e2tag2qapjg" path="res://sprites/torch animation_0022.png" id="23_537ju"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_md01v"]
+size = Vector2(811, 1275)
+
+[sub_resource type="Animation" id="Animation_xudrm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_aaln5")]
+}
+
+[sub_resource type="Animation" id="Animation_xam77"]
+resource_name = "activated"
+length = 2.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.19999999, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2, 2.1, 2.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("2_fk6k2"), ExtResource("3_vl3lj"), ExtResource("4_tpdg5"), ExtResource("5_u21k5"), ExtResource("6_gowpi"), ExtResource("7_gc1ia"), ExtResource("8_8w4c1"), ExtResource("9_5glvl"), ExtResource("10_wyayl"), ExtResource("11_326o6"), ExtResource("8_8w4c1"), ExtResource("12_5ygah"), ExtResource("13_hqlns"), ExtResource("14_psd5a"), ExtResource("15_axk4k"), ExtResource("16_lvyex"), ExtResource("17_75f6u"), ExtResource("18_8bi8c"), ExtResource("19_r1kaj"), ExtResource("20_j5l5w"), ExtResource("21_kbf4l"), ExtResource("22_fxwnl"), ExtResource("23_537ju")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yyywg"]
+_data = {
+&"RESET": SubResource("Animation_xudrm"),
+&"activated": SubResource("Animation_xam77")
+}
+
+[node name="checkpoint" type="Node2D" unique_id=311081571]
+script = ExtResource("1_fk6k2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1273520159]
+position = Vector2(-7, -26)
+texture = ExtResource("1_aaln5")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=235844898]
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1654112445]
+position = Vector2(-8.5, 61.5)
+shape = SubResource("RectangleShape2D_md01v")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=863525204]
+libraries/ = SubResource("AnimationLibrary_yyywg")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
