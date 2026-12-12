@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://cy4ahjp5mlemp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sfpqe"]
+
+[node name="forestvne" type="Area2D" unique_id=355528789]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=638395862 groups=["vine_collisions"]]
+position = Vector2(512, 57)
+scale = Vector2(3.9200106, 3.2400007)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1715014649 groups=["vine_collisions"]]
+position = Vector2(568, 47)
+scale = Vector2(3.9200106, 3.2400007)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=350104864 groups=["vine_collisions"]]
+position = Vector2(597, 33)
+scale = Vector2(3.9200106, 3.2400007)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1820294090 groups=["vine_collisions"]]
+position = Vector2(651, 33)
+scale = Vector2(3.9200106, 3.2400007)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="." unique_id=100865366 groups=["vine_collisions"]]
+position = Vector2(701, 53)
+scale = Vector2(3.1040742, 3.2400007)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="." unique_id=1845796165 groups=["vine_collisions"]]
+position = Vector2(1835, 518)
+scale = Vector2(4.384074, 3.5200007)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="." unique_id=1069400196 groups=["vine_collisions"]]
+position = Vector2(1869, 493)
+scale = Vector2(2.744074, 3.2400007)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="." unique_id=1912556485 groups=["vine_collisions"]]
+position = Vector2(2027.9999, 16)
+scale = Vector2(4.984074, 3.6400003)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="." unique_id=161825737 groups=["vine_collisions"]]
+position = Vector2(2103, 56)
+scale = Vector2(4.4240546, 4.1200004)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="." unique_id=168174161 groups=["vine_collisions"]]
+position = Vector2(2196, 85.00001)
+scale = Vector2(6.224035, 4.1200004)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="." unique_id=96745800 groups=["vine_collisions"]]
+position = Vector2(2293, 55.000008)
+scale = Vector2(6.224035, 4.1200004)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="." unique_id=649080529 groups=["vine_collisions"]]
+position = Vector2(2471, 105)
+scale = Vector2(6.224035, 4.1200004)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="." unique_id=968700418 groups=["vine_collisions"]]
+position = Vector2(2617, 42.000004)
+scale = Vector2(11.191593, 6.8824515)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="." unique_id=980776381 groups=["vine_collisions"]]
+position = Vector2(2617, 42.000004)
+scale = Vector2(11.191593, 6.8824515)
+shape = SubResource("CircleShape2D_sfpqe")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="." unique_id=1068640997 groups=["vine_collisions"]]
+position = Vector2(2371, 107)
+rotation = -1.114062
+scale = Vector2(6.2240343, 4.1200004)
+shape = SubResource("CircleShape2D_sfpqe")

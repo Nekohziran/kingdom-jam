@@ -1,13 +1,35 @@
 [gd_scene format=3 uid="uid://bc6vu1v4eilcd"]
 
 [ext_resource type="Texture2D" uid="uid://c07ydpvbtiras" path="res://BG/forest.png" id="1_5gulk"]
+[ext_resource type="PackedScene" uid="uid://cy4ahjp5mlemp" path="res://scenes/forestvne.tscn" id="1_l47jr"]
+[ext_resource type="PackedScene" uid="uid://dvokd5b6xex3x" path="res://scenes/checkpoint.tscn" id="2_jopvc"]
 [ext_resource type="PackedScene" uid="uid://dyatjiiax0vx4" path="res://character stuff/character_1.tscn" id="2_l47jr"]
+[ext_resource type="PackedScene" uid="uid://bef6ox3fn0t1c" path="res://scenes/killzone.tscn" id="2_litfj"]
+[ext_resource type="Script" uid="uid://m6qnwrl06g17" path="res://scenes/forestvne.gd" id="3_7bojb"]
+[ext_resource type="Texture2D" uid="uid://cm1drkmt7kp8y" path="res://BG/forest wood outside.png" id="5_v5sxu"]
+[ext_resource type="Texture2D" uid="uid://b36j4wekpq86n" path="res://BG/forest odun.png" id="6_nsc44"]
+[ext_resource type="PackedScene" uid="uid://blje7rhwba6bj" path="res://scenes/forestmovingplatform.tscn" id="9_rsgco"]
 
 [node name="forest_scene" type="Node2D" unique_id=1345712975]
 
 [node name="Forest" type="Sprite2D" parent="." unique_id=512967994]
 texture = ExtResource("1_5gulk")
 centered = false
+
+[node name="killzone" parent="." unique_id=1217472498 instance=ExtResource("2_litfj")]
+position = Vector2(108, 816.00006)
+scale = Vector2(10.644039, 1.9992682)
+
+[node name="killzone2" parent="." unique_id=863510440 instance=ExtResource("2_litfj")]
+position = Vector2(1314, 818.00006)
+scale = Vector2(27.24403, 1.9992682)
+
+[node name="checkpoint" parent="." unique_id=311081571 instance=ExtResource("2_jopvc")]
+position = Vector2(203, 456)
+scale = Vector2(0.05, 0.05)
+
+[node name="forestvne" parent="." unique_id=1287116493 instance=ExtResource("1_l47jr")]
+script = ExtResource("3_7bojb")
 
 [node name="forest yer" type="StaticBody2D" parent="." unique_id=952151596]
 
@@ -19,7 +41,65 @@ polygon = PackedVector2Array(209, 647, 211, 554, 176, 523, 173, 496, 184, 491, 2
 polygon = PackedVector2Array(248, 417, 239, 376, 244, 373, 369, 375, 372, 385, 358, 424)
 
 [node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="forest yer" unique_id=1626837585]
+build_mode = 1
+polygon = PackedVector2Array(1134, 267, 1150, 249, 1180, 274, 1231, 228, 1228, 224, 1125, 215, 1122, 219, 1131, 267)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="forest yer" unique_id=1448385028]
+polygon = PackedVector2Array(1309, 352, 1332, 312, 1330, 307, 1278, 304, 1277, 309)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="forest yer" unique_id=542202388]
+build_mode = 1
+polygon = PackedVector2Array(1427, 290, 1443, 239, 1463, 242, 1475, 189, 1471, 186, 1394, 209)
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="forest yer" unique_id=1565775855]
+build_mode = 1
+polygon = PackedVector2Array(1549, 131, 1526, 99, 1548, 73, 1617, 89, 1584, 153, 1567, 109)
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="forest yer" unique_id=1561450564]
+build_mode = 1
+polygon = PackedVector2Array(1576, 648, 1595, 371, 1693, 346, 1694, 351, 1668, 374, 1674, 532, 1904, 529, 1899, 471, 1877, 458, 1871, 458, 1876, 449, 1883, 450, 1995, 412, 2015, 422, 2011, 647)
+
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="forest yer" unique_id=829651264]
+build_mode = 1
+polygon = PackedVector2Array(2797, 649, 2786, 408, 2860, 359, 2906, 361, 2908, 351, 2911, 348, 2993, 359, 2994, 365, 2993, 376, 3039, 384, 3070, 385, 3130, 380, 3193, 409, 3298, 406, 3345, 431, 3374, 425, 3384, 425, 3394, 422, 3463, 457, 3486, 492, 3553, 484, 3575, 474, 3585, 472, 3617, 453, 3622, 454, 3689, 416, 3711, 401, 3728, 384, 3741, 377, 3743, 372, 3754, 365, 3755, 358, 3773, 342, 3842, 311, 3871, 307, 3876, 295, 3880, 301, 3883, 299, 3885, 280, 3894, 274, 3942, 258, 3959, 326, 3961, 324, 3973, 247, 3973, 235, 3972, 188, 3975, 185, 3978, 167, 3968, 159, 3969, 127, 3930, 135, 3926, 129, 3925, 118, 3952, 91, 4000, 82, 4008, 653)
+
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="forest yer" unique_id=1224849377]
+position = Vector2(1, 0)
+build_mode = 1
+polygon = PackedVector2Array(3017, 242, 3042, 263, 3075, 277, 3130, 291, 3145, 291, 3186, 310, 3141, 292, 3120, 293, 3057, 274, 3030, 258, 3007, 240, 3017, 245, 3016, 241)
+
+[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="forest yer" unique_id=1292664631]
+build_mode = 1
+polygon = PackedVector2Array(3363, 151, 3409, 146, 3423, 141, 3423, 144, 3409, 151, 3421, 152, 3489, 133, 3492, 135, 3481, 142, 3481, 147, 3490, 151, 3502, 150, 3503, 155, 3493, 159, 3494, 168, 3502, 171, 3499, 175, 3500, 178, 3494, 179, 3496, 182, 3494, 184, 3490, 183, 3489, 189, 3492, 194, 3490, 196, 3486, 195, 3479, 196, 3468, 196, 3447, 192, 3427, 194, 3415, 198, 3415, 203, 3402, 207, 3392, 212, 3390, 215, 3387, 215, 3386, 213, 3390, 208, 3389, 201, 3385, 199, 3371, 202, 3370, 200, 3366, 201, 3363, 200, 3370, 188, 3360, 189, 3359, 188, 3371, 180, 3369, 172, 3355, 180, 3369, 162, 3372, 153)
+
+[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="forest yer" unique_id=1553223066]
+build_mode = 1
+polygon = PackedVector2Array(3214, 305, 3234, 296, 3239, 293, 3304, 282, 3334, 281, 3383, 272, 3387, 275, 3396, 274, 3396, 276, 3376, 276, 3332, 283, 3302, 284, 3263, 291, 3238, 295)
+
+[node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="forest yer" unique_id=1709978926]
+build_mode = 1
+polygon = PackedVector2Array(3560, 322, 3585, 314, 3660, 312, 3672, 310, 3681, 304, 3689, 304, 3724, 292, 3765, 264, 3781, 247, 3788, 236, 3791, 237, 3806, 216, 3810, 212, 3818, 191, 3818, 197, 3808, 219, 3807, 227, 3808, 228, 3818, 215, 3827, 192, 3827, 198, 3822, 211, 3816, 224, 3817, 238, 3821, 239, 3831, 235, 3835, 231, 3839, 231, 3848, 223, 3849, 225, 3858, 225, 3841, 238, 3834, 241, 3818, 240, 3813, 229, 3798, 232, 3772, 260, 3750, 277, 3726, 293, 3688, 306, 3663, 314, 3585, 316, 3561, 323)
 
 [node name="character 1" parent="." unique_id=717314733 instance=ExtResource("2_l47jr")]
-position = Vector2(230, 461)
+position = Vector2(204, 453)
 scale = Vector2(0.3, 0.3)
+
+[node name="Camera2D" type="Camera2D" parent="character 1" unique_id=877870554]
+limit_left = 0
+limit_top = 0
+limit_right = 4000
+limit_bottom = 648
+
+[node name="ForestWoodOutside" type="Sprite2D" parent="." unique_id=1662413576]
+position = Vector2(9, 2)
+texture = ExtResource("5_v5sxu")
+centered = false
+
+[node name="ForestOdun" type="Sprite2D" parent="." unique_id=99728192]
+texture = ExtResource("6_nsc44")
+centered = false
+
+[node name="forestmovingplatform" parent="." unique_id=1940542025 instance=ExtResource("9_rsgco")]
+position = Vector2(312, 237)
+
+[connection signal="body_entered" from="forestvne" to="forestvne" method="_on_body_entered"]

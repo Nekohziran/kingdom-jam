@@ -4,7 +4,7 @@ class_name Player
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
 const SPEED = 300.0
-const JUMP_VELOCITY = -460.0
+const JUMP_VELOCITY = -480.0
 
 var last_direction
 

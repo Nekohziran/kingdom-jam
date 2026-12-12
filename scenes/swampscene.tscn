@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ds6l1sdmn1bjf"]
+
+[ext_resource type="Texture2D" uid="uid://bm17jk7cps7uq" path="res://BG/swamp looonggg way.png" id="1_y8roq"]
+[ext_resource type="Texture2D" uid="uid://c07ydpvbtiras" path="res://BG/forest.png" id="2_nnho3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qosno"]
+
+[node name="swampscene" type="Node2D" unique_id=242043679]
+visible = false
+
+[node name="SwampLooongggWay" type="Sprite2D" parent="." unique_id=104592749]
+texture = ExtResource("1_y8roq")
+centered = false
+
+[node name="Forest" type="Sprite2D" parent="." unique_id=1552460465]
+position = Vector2(5212, -324)
+texture = ExtResource("2_nnho3")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1932136737]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=625809367]
+shape = SubResource("RectangleShape2D_qosno")

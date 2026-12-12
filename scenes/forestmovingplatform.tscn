@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://blje7rhwba6bj"]
+
+[ext_resource type="Texture2D" uid="uid://d0f04mhtuskok" path="res://BG/forest chunk.png" id="1_nqc3h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
+size = Vector2(157.20341, 7.9792786)
+
+[node name="forestmovingplatform" type="Node2D" unique_id=1940542025]
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=756095278]
+
+[node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=1544679734]
+texture = ExtResource("1_nqc3h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1053183141]
+position = Vector2(1.1797857, -13.057577)
+rotation = -0.052812982
+shape = SubResource("RectangleShape2D_sfpqe")
+one_way_collision = true
