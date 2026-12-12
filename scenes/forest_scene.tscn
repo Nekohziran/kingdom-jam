@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bc6vu1v4eilcd"]
+
+[ext_resource type="Texture2D" uid="uid://c07ydpvbtiras" path="res://BG/forest.png" id="1_5gulk"]
+[ext_resource type="PackedScene" uid="uid://dyatjiiax0vx4" path="res://character stuff/character_1.tscn" id="2_l47jr"]
+
+[node name="forest_scene" type="Node2D" unique_id=1345712975]
+
+[node name="Forest" type="Sprite2D" parent="." unique_id=512967994]
+texture = ExtResource("1_5gulk")
+centered = false
+
+[node name="forest yer" type="StaticBody2D" parent="." unique_id=952151596]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="forest yer" unique_id=2030815405]
+build_mode = 1
+polygon = PackedVector2Array(209, 647, 211, 554, 176, 523, 173, 496, 184, 491, 277, 517, 283, 548, 429, 547, 469, 518, 470, 482, 474, 478, 553, 477, 566, 465, 562, 359, 543, 348, 472, 385, 437, 342, 437, 333, 475, 331, 518, 284, 586, 289, 620, 251, 670, 245, 693, 227, 692, 164, 548, 164, 536, 149, 505, 149, 503, 145, 505, 141, 609, 131, 667, 140, 726, 131, 738, 131, 801, 136, 833, 101, 835, 104, 1025, 103, 1043, 125, 1048, 648)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="forest yer" unique_id=182263982]
+polygon = PackedVector2Array(248, 417, 239, 376, 244, 373, 369, 375, 372, 385, 358, 424)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="forest yer" unique_id=1626837585]
+
+[node name="character 1" parent="." unique_id=717314733 instance=ExtResource("2_l47jr")]
+position = Vector2(230, 461)
+scale = Vector2(0.3, 0.3)

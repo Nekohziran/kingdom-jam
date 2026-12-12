@@ -310,7 +310,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
-size = Vector2(51, 230)
+size = Vector2(103, 215)
 
 [node name="character 1" type="CharacterBody2D" unique_id=717314733]
 collision_layer = 3
@@ -327,8 +327,8 @@ shape = SubResource("RectangleShape2D_vl3lj")
 position = Vector2(19, -46.000008)
 scale = Vector2(0.51, 0.51)
 sprite_frames = SubResource("SpriteFrames_sfpqe")
-animation = &"idle"
+animation = &"running"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1045071322]
-position = Vector2(6, 24)
+position = Vector2(-4.5, 16.5)
 shape = SubResource("RectangleShape2D_sfpqe")

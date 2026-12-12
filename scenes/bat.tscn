@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://b54or3fdsx8ag"]
+
+[ext_resource type="Script" uid="uid://dtr87uldvfo3h" path="res://bat.gd" id="1_cnldk"]
+[ext_resource type="Texture2D" uid="uid://bvkjesaue8oja" path="res://sprites/bat/bat flying_0001.png" id="2_cv41e"]
+[ext_resource type="Texture2D" uid="uid://dts4anys2s5uq" path="res://sprites/bat/bat flying_0002.png" id="3_pn0sf"]
+[ext_resource type="Texture2D" uid="uid://b2orty61mxria" path="res://sprites/bat/bat flying_0003.png" id="4_pphv1"]
+[ext_resource type="Texture2D" uid="uid://c3wfvfeto8adl" path="res://sprites/bat/bat flying_0004.png" id="5_ss3wr"]
+[ext_resource type="Texture2D" uid="uid://bn7jbpvimt2nr" path="res://sprites/bat/bat flying_0005.png" id="6_0imbl"]
+[ext_resource type="Texture2D" uid="uid://cyraora2e1hsq" path="res://sprites/bat/bat flying_0006.png" id="7_smajg"]
+[ext_resource type="Texture2D" uid="uid://btstgr81w0srl" path="res://sprites/bat/bat flying_0007.png" id="8_m5yng"]
+[ext_resource type="Texture2D" uid="uid://gnopbakcsr3o" path="res://sprites/bat/bat flying_0008.png" id="9_m2fsa"]
+[ext_resource type="Texture2D" uid="uid://ghb04vvx33wm" path="res://sprites/bat/bat flying_0009.png" id="10_etylc"]
+[ext_resource type="Texture2D" uid="uid://cwgnt6nm35pjh" path="res://sprites/bat/bat flying_0010.png" id="11_kn0w6"]
+[ext_resource type="Texture2D" uid="uid://5gh2nwgi3ni" path="res://sprites/bat/bat flying_0011.png" id="12_idg78"]
+[ext_resource type="Texture2D" uid="uid://cmf3a2bkymhoi" path="res://sprites/bat/bat flying_0012.png" id="13_uk23r"]
+[ext_resource type="Texture2D" uid="uid://dymco3si50udh" path="res://sprites/bat/bat flying_0013.png" id="14_0jctg"]
+[ext_resource type="Texture2D" uid="uid://dcksgd1jij0g2" path="res://sprites/bat/bat flying_0014.png" id="15_27o3n"]
+[ext_resource type="Texture2D" uid="uid://dnxt2e0rxy2hk" path="res://sprites/bat/bat flying_0015.png" id="16_2bnpe"]
+[ext_resource type="Texture2D" uid="uid://dbkyc8vanllkc" path="res://sprites/bat/bat flying_0016.png" id="17_p43t4"]
+[ext_resource type="Texture2D" uid="uid://dahvy5ceugvso" path="res://sprites/bat/bat flying_0017.png" id="18_1ca3e"]
+[ext_resource type="Texture2D" uid="uid://cxdux4hkmsbdp" path="res://sprites/bat/bat flying_0018.png" id="19_n4gqs"]
+[ext_resource type="Texture2D" uid="uid://85es7qo542jk" path="res://sprites/bat/bat flying_0019.png" id="20_m5qm7"]
+[ext_resource type="Texture2D" uid="uid://b46bq7q18m0ps" path="res://sprites/bat/bat flying_0020.png" id="21_88a2k"]
+[ext_resource type="Texture2D" uid="uid://ct2i6oc8pybu3" path="res://sprites/bat/bat flying_0021.png" id="22_2yic3"]
+[ext_resource type="Texture2D" uid="uid://dbu26gr2tk0pu" path="res://sprites/bat/bat flying_0022.png" id="23_ilhet"]
+[ext_resource type="Texture2D" uid="uid://b3mrgok2djxph" path="res://sprites/bat/bat flying_0023.png" id="24_hxbdp"]
+[ext_resource type="Texture2D" uid="uid://b2dwx0xm4taos" path="res://sprites/bat/bat flying_0024.png" id="25_32ujx"]
+[ext_resource type="Texture2D" uid="uid://d1s8nnecj0s8g" path="res://sprites/bat/bat flying_0025.png" id="26_avdxd"]
+[ext_resource type="Texture2D" uid="uid://buu6786i0je35" path="res://sprites/bat/bat flying_0026.png" id="27_3raw8"]
+[ext_resource type="Texture2D" uid="uid://ct4b4ajkaaicm" path="res://sprites/bat/bat flying_0027.png" id="28_ptiuu"]
+[ext_resource type="Texture2D" uid="uid://dcis80uwd8ini" path="res://sprites/bat/bat flying_0028.png" id="29_225oh"]
+[ext_resource type="Texture2D" uid="uid://d3qnx6o6hwrh7" path="res://sprites/bat/bat flying_0029.png" id="30_h6u2m"]
+[ext_resource type="Texture2D" uid="uid://dhwtlhsdegx0f" path="res://sprites/bat/bat flying_0030.png" id="31_c0ecs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
+size = Vector2(105, 93)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sfpqe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_cv41e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pn0sf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_pphv1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ss3wr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0imbl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_smajg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_m5yng")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_m2fsa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_etylc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_kn0w6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_idg78")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_uk23r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_0jctg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_27o3n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2bnpe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_p43t4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_1ca3e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_n4gqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_m5qm7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_88a2k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_2yic3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_ilhet")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_hxbdp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_32ujx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_avdxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_3raw8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ptiuu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_225oh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_h6u2m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_c0ecs")
+}],
+"loop": 1,
+"name": &"flying",
+"speed": 24.0
+}]
+
+[node name="bat" type="CharacterBody2D" unique_id=1525542917]
+script = ExtResource("1_cnldk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1559438734]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1758738971]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=225909691]
+shape = SubResource("RectangleShape2D_sfpqe")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=396455983]
+sprite_frames = SubResource("SpriteFrames_sfpqe")
+animation = &"flying"
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
