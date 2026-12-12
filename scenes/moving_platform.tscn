@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://ylclix8vbef1"]
 
-[ext_resource type="Texture2D" uid="uid://dyj67apbxgecl" path="res://icon.svg" id="1_ms375"]
+[ext_resource type="Texture2D" uid="uid://dcd4fwkal8kn6" path="res://BG/swamp_chunk3.png" id="1_ms375"]
 
 [node name="moving platform" type="AnimatableBody2D" unique_id=309944544]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=186080297]
-scale = Vector2(1, 0.24000025)
+[node name="SwampChunk3" type="Sprite2D" parent="." unique_id=98819153]
+position = Vector2(0, -1)
 texture = ExtResource("1_ms375")

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://7hx3e2q1qgu"]
 
-[ext_resource type="Script" uid="uid://0idmyb2vvcee" path="res://scenes/bat_2.gd" id="1_jpshf"]
+[ext_resource type="Script" uid="uid://0idmyb2vvcee" path="res://enemies/bat/bat_2.gd" id="1_jpshf"]
 [ext_resource type="Texture2D" uid="uid://bvkjesaue8oja" path="res://sprites/bat/bat flying_0001.png" id="2_bml12"]
 [ext_resource type="Texture2D" uid="uid://dts4anys2s5uq" path="res://sprites/bat/bat flying_0002.png" id="3_exbtb"]
 [ext_resource type="Texture2D" uid="uid://b2orty61mxria" path="res://sprites/bat/bat flying_0003.png" id="4_cbvhm"]
@@ -31,7 +31,7 @@
 [ext_resource type="Texture2D" uid="uid://dcis80uwd8ini" path="res://sprites/bat/bat flying_0028.png" id="29_k33vm"]
 [ext_resource type="Texture2D" uid="uid://d3qnx6o6hwrh7" path="res://sprites/bat/bat flying_0029.png" id="30_koun7"]
 [ext_resource type="Texture2D" uid="uid://dhwtlhsdegx0f" path="res://sprites/bat/bat flying_0030.png" id="31_blfm4"]
-[ext_resource type="Script" uid="uid://bbsvin45ufic8" path="res://scenes/animated_sprite_2d.gd" id="32_exbtb"]
+[ext_resource type="Script" uid="uid://bbsvin45ufic8" path="res://enemies/bat/animated_sprite_2d.gd" id="32_exbtb"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_sfpqe"]
 animations = [{

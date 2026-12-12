@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://8c52c440xam8"]
+
+[ext_resource type="Texture2D" uid="uid://bm17jk7cps7uq" path="res://BG/swamp looonggg way.png" id="1_gf172"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xqa5d"]
+size = Vector2(364, 403)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vraio"]
+size = Vector2(54.22962, 122)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t81qs"]
+size = Vector2(185.24228, 308.39877)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hs2ao"]
+size = Vector2(29.036983, 17.087212)
+
+[node name="SWAMPGROUND" type="StaticBody2D" unique_id=161433262]
+
+[node name="SwampLooongggWay" type="Sprite2D" parent="." unique_id=1653281924]
+visible = false
+texture = ExtResource("1_gf172")
+centered = false
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=197095728]
+position = Vector2(55.43849, 546.8444)
+build_mode = 1
+polygon = PackedVector2Array(-54.43849, -1.8444214, 5.561508, -2.8444214, 268.56152, -1.8444214, 328.56152, 46.15558, 464.56152, 46.15558, 496.56152, -7.8444214, 682.5615, -50.84442, 726.5615, -95.84442, 789.5615, -97.84442, 790.5615, -110.84442, 791.5615, -115.84442, 798.5615, -121.84442, 833.5615, -122.84442, 839.5615, -135.84442, 918.5615, -136.84442, 919.5615, -118.84442, 919.5615, -115.84442, 954.5615, -116.84442, 954.5615, -100.84442, 953.5615, -95.84442, 1169.5615, -97.84442, 1169.5615, -131.84442, 1207.5615, -131.84442, 1207.5615, -168.84442, 1317.5615, -183.84442, 1372.5615, -201.84442, 1443.5615, 108.15558, -59.43849, 106.15558)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=80661813]
+position = Vector2(181, 191.5)
+shape = SubResource("RectangleShape2D_xqa5d")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1000756508]
+position = Vector2(361.66568, 309.90485)
+rotation = -0.67557424
+scale = Vector2(1.8394502, -1.0468527)
+shape = SubResource("RectangleShape2D_vraio")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1771334340]
+position = Vector2(336.91895, 163.96571)
+rotation = 3.012527
+scale = Vector2(0.8198155, -1.1172167)
+shape = SubResource("RectangleShape2D_t81qs")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=1526789078]
+position = Vector2(782.20215, 236.04182)
+scale = Vector2(12.659571, 6.208364)
+shape = SubResource("RectangleShape2D_hs2ao")
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="." unique_id=1343254506]
+build_mode = 1
+polygon = PackedVector2Array(1569, 648, 1587, 418, 1545, 396, 1545, 392, 1558, 387, 1537, 371, 1692, 432, 1681, 412, 1731, 447, 1787, 460, 1802, 476, 1791, 484, 1759, 478, 1806, 651)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="." unique_id=1388827856]
+build_mode = 1
+polygon = PackedVector2Array(1917, 648, 1951, 400, 1890, 437, 1902, 420, 1864, 438, 1894, 409, 1881, 403, 1949, 365, 1927, 363, 1969, 353, 1984, 352, 1959, 370, 1963, 372, 1971, 379, 1945, 388, 1964, 393, 1955, 398, 1945, 650)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="." unique_id=448780948]
+build_mode = 1
+polygon = PackedVector2Array(2131, 647, 2089, 318, 2057, 331, 2086, 333, 2042, 350, 2036, 324, 2027, 309, 2048, 299, 2047, 312, 2125, 270, 2143, 266, 2136, 281, 2187, 276, 2092, 316, 2104, 356, 2156, 650)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="." unique_id=827800831]
+build_mode = 1
+polygon = PackedVector2Array(2251, 648, 2199, 415, 2240, 414, 2288, 446, 2391, 462, 2445, 417, 2456, 381, 2462, 422, 2541, 500, 2588, 653)
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="." unique_id=1781546958]
+build_mode = 1
+polygon = PackedVector2Array(2672, 649, 2711, 502, 2787, 541, 2804, 605, 3068, 573, 3080, 524, 3102, 498, 3271, 486, 3283, 487, 3286, 496, 3287, 514, 3371, 510, 3380, 512, 3384, 525, 3375, 537, 3379, 579, 3384, 583, 3580, 584, 3812, 577, 3905, 572, 3933, 488, 3885, 401, 3600, 365, 3574, 396, 3563, 398, 3477, 368, 3467, 357, 3469, 347, 3505, 313, 3522, 281, 3743, 262, 3737, 170, 3707, 157, 3536, 158, 3530, 166, 3398, 153, 3391, 142, 3430, -5, 4010, 3, 4008, 661)
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="." unique_id=1337583321]
+build_mode = 1
+polygon = PackedVector2Array(3186, -3, 3201, 119, 3191, 129, 3022, 52, 2958, 80, 2920, 265, 3016, 268, 3025, 231, 3159, 227, 3143, 311, 3133, 318, 3067, 304, 3005, 353, 2849, 350, 2780, 411, 2772, 413, 2697, 391, 2689, 390, 2638, 284, 2574, 283, 2504, 280, 2348, 199, 2135, 90, 1889, 172, 1658, 121, 1400, 132, 1316, -12, 2444, 0, 2451, 86, 2452, 112, 2764, 142, 2766, 1)
