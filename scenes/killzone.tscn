@@ -1,4 +1,13 @@
-[gd_scene format=3 uid="uid://cmmmbcpvasutk"]
+[gd_scene format=3 uid="uid://bef6ox3fn0t1c"]
 
-[node name="killzone" type="Area2D" unique_id=2098682372]
-collision_mask = 2
+[ext_resource type="Script" uid="uid://cp2pd1hdq3oqj" path="res://scenes/killzone.gd" id="1_xlapc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
+
+[node name="killzone" type="Area2D" unique_id=1217472498]
+script = ExtResource("1_xlapc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=920117881]
+shape = SubResource("RectangleShape2D_sfpqe")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

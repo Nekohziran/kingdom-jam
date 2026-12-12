@@ -9,7 +9,10 @@ func activate():
 	Gamemanager.current_checkpoint = self
 	activated = true
 	$AnimationPlayer.play("activated")
+	
+
 
 func _on_area_2d_area_entered(area):
 	if area.get_parent() is Player && !activated:
 		activate()
+	

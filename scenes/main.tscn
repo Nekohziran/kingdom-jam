@@ -3,11 +3,22 @@
 [ext_resource type="PackedScene" uid="uid://dyatjiiax0vx4" path="res://character stuff/character_1.tscn" id="1_o5qli"]
 [ext_resource type="PackedScene" uid="uid://v2k4byljlclk" path="res://scenes/ground.tscn" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://dvokd5b6xex3x" path="res://scenes/checkpoint.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://bef6ox3fn0t1c" path="res://scenes/killzone.tscn" id="4_jyhfs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
 
 [node name="main" type="Node2D" unique_id=349163950]
 
 [node name="ground" parent="." unique_id=1731562475 instance=ExtResource("1_sugp2")]
 position = Vector2(10, 497)
+
+[node name="checkpoint" parent="." unique_id=311081571 instance=ExtResource("2_0wfyh")]
+position = Vector2(372, 416.00003)
+scale = Vector2(0.05614629, 0.05614629)
+
+[node name="checkpoint2" parent="." unique_id=131629131 instance=ExtResource("2_0wfyh")]
+position = Vector2(954, 353.99997)
+scale = Vector2(0.19999754, 0.19999754)
 
 [node name="character 1" parent="." unique_id=717314733 instance=ExtResource("1_o5qli")]
 position = Vector2(73, 410)
@@ -17,9 +28,9 @@ scale = Vector2(0.44, 0.44)
 scale = Vector2(2.2727273, 2.2727273)
 limit_left = 0
 limit_bottom = 655
-position_smoothing_enabled = true
 
-[node name="checkpoint" parent="." unique_id=311081571 instance=ExtResource("2_0wfyh")]
-position = Vector2(372, 416.00003)
-scale = Vector2(0.05614629, 0.05614629)
-spawnpoint = null
+[node name="killzone" parent="." unique_id=1217472498 instance=ExtResource("4_jyhfs")]
+position = Vector2(572, 453)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="killzone" unique_id=1970352556]
+shape = SubResource("RectangleShape2D_sfpqe")
