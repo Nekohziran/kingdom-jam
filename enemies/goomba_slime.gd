@@ -1,7 +1,6 @@
 extends CharacterBody2D
 
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
-@onready var character_1: Player = $"character 1"
 
 @onready var ray_castright: RayCast2D = $RayCastright
 @onready var ray_castleft: RayCast2D = $RayCastleft
@@ -29,12 +28,12 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 
-func _on_area_2d_body_entered(_body: Player):
+func _on_area_2d_body_entered(_body: Player) -> void:
 	animated_sprite_2d.play("dead")
 	queue_free()
 
 
-func _on_kill_aura_body_entered(_body: Player):
+func _on_kill_aura_body_entered(_body: Player) -> void:
 	die()
 	
 	

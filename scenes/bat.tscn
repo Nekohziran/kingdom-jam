@@ -146,5 +146,6 @@ shape = SubResource("RectangleShape2D_sfpqe")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=396455983]
 sprite_frames = SubResource("SpriteFrames_sfpqe")
 animation = &"flying"
+autoplay = "flying"
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

@@ -5,27 +5,27 @@
 [node name="forestvne" type="Area2D" unique_id=355528789]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=638395862 groups=["vine_collisions"]]
-position = Vector2(512, 57)
+position = Vector2(512, 47.000008)
 scale = Vector2(3.9200106, 3.2400007)
 shape = SubResource("CircleShape2D_sfpqe")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1715014649 groups=["vine_collisions"]]
-position = Vector2(568, 47)
+position = Vector2(568, 37.000008)
 scale = Vector2(3.9200106, 3.2400007)
 shape = SubResource("CircleShape2D_sfpqe")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=350104864 groups=["vine_collisions"]]
-position = Vector2(597, 33)
+position = Vector2(597, 23.000008)
 scale = Vector2(3.9200106, 3.2400007)
 shape = SubResource("CircleShape2D_sfpqe")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1820294090 groups=["vine_collisions"]]
-position = Vector2(651, 33)
+position = Vector2(651, 23.000008)
 scale = Vector2(3.9200106, 3.2400007)
 shape = SubResource("CircleShape2D_sfpqe")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="." unique_id=100865366 groups=["vine_collisions"]]
-position = Vector2(701, 53)
+position = Vector2(700.99994, 42.999996)
 scale = Vector2(3.1040742, 3.2400007)
 shape = SubResource("CircleShape2D_sfpqe")
 

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b48eakvtiphec"]
+
+[ext_resource type="Texture2D" uid="uid://csg4cw2pbytb5" path="res://sprites/bullet.png" id="1_mkf8s"]
+[ext_resource type="Script" uid="uid://4sjs8gw8b7df" path="res://scenes/bullet.gd" id="1_y25gk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qosno"]
+
+[node name="bullet" type="Area2D" unique_id=1025535291]
+scale = Vector2(0.185, 0.185)
+script = ExtResource("1_y25gk")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2091279420]
+scale = Vector2(0.465, 0.465)
+texture = ExtResource("1_mkf8s")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=680997635]
+position = Vector2(145.94595, 0)
+scale = Vector2(8.135138, 8.135138)
+shape = SubResource("CircleShape2D_qosno")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

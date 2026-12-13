@@ -1,10 +1,14 @@
 extends CharacterBody2D
 class_name Player
-
+@export var coyote_time:= 2.0
+var coyote_timer := 0.0
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
+@onready var bullet_scene = preload("res://scenes/bullet.tscn")
+
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -480.0
+var is_crouching = false
 
 var last_direction
 
@@ -19,10 +23,30 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+		coyote_timer-=delta
+	else:
+		coyote_timer = coyote_time
+
+	if Input.is_action_just_released("jump") and velocity.y < 0:
+		velocity.y = JUMP_VELOCITY / 4
 
 	  # Handle jump.
-	if Input.is_action_just_pressed("jump") and is_on_floor():
+	if Input.is_action_just_pressed("jump") and coyote_timer > 0.0:
 		velocity.y = JUMP_VELOCITY
+		coyote_timer = 0.0
+		
+	if Input.is_action_just_pressed("shoot"):
+		shoot()
+		
+
+func shoot():
+	var bullet = bullet_scene.instantiate()
+	bullet.position = position
+	
+	bullet.bullet_direction = (position - get_global_mouse_position()).normalized()
+	get_parent().add_child(bullet)
+	pass
+	
 
 func process_movement() -> void:
 	var direction := Input.get_axis("left", "right")
@@ -41,3 +65,4 @@ func play_animation(dir: Vector2) -> void:
 	
 func die():
 	Gamemanager.respawn_player()
+	

@@ -9,10 +9,107 @@
 [ext_resource type="PackedScene" uid="uid://bef6ox3fn0t1c" path="res://scenes/killzone.tscn" id="5_4k873"]
 [ext_resource type="PackedScene" uid="uid://8c52c440xam8" path="res://BG/swampcollision.tscn" id="7_takkc"]
 [ext_resource type="Texture2D" uid="uid://cs7cw6n1bstd6" path="res://BG/swamp_tahta.png" id="8_w2ye6"]
+[ext_resource type="PackedScene" uid="uid://ylclix8vbef1" path="res://scenes/moving_platform.tscn" id="10_1xc3i"]
+[ext_resource type="Script" uid="uid://denvjbd6xli3" path="res://scenes/changescenetoforest.gd" id="11_n2b5l"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
 
+[sub_resource type="Animation" id="Animation_1xc3i"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(3368.0002, 366)]
+}
+
+[sub_resource type="Animation" id="Animation_n2b5l"]
+resource_name = "move"
+length = 3.0000000000000004
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(3368, 420), Vector2(3368.0002, 291.00003), Vector2(3368, 420)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yi7jp"]
+_data = {
+&"RESET": SubResource("Animation_1xc3i"),
+&"move": SubResource("Animation_n2b5l")
+}
+
+[sub_resource type="Animation" id="Animation_yi7jp"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(3263, 222)]
+}
+
+[sub_resource type="Animation" id="Animation_u7664"]
+resource_name = "new_animation"
+length = 3.0000000000000004
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(3263, -30), Vector2(3263, 222), Vector2(3263, -30)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_bdgjk"]
+_data = {
+&"RESET": SubResource("Animation_yi7jp"),
+&"new_animation": SubResource("Animation_u7664")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xqa5d"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_sfpqe"]
+
 [node name="swampscene" type="Node2D" unique_id=242043679]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1694936471]
+position = Vector2(46, -92.2)
+scale = Vector2(16.8, 1.9200001)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=319211310]
+scale = Vector2(4.8, 4.8)
+shape = SubResource("RectangleShape2D_sfpqe")
+
+[node name="ColorRect" type="ColorRect" parent="Area2D/CollisionShape2D" unique_id=1750629601]
+offset_left = -9.791666
+offset_top = -27.8125
+offset_right = 30.208334
+offset_bottom = 12.1875
+color = Color(0.09803922, 0.11372549, 0.1254902, 1)
 
 [node name="SwampLooongggWay" type="Sprite2D" parent="." unique_id=104592749]
 texture = ExtResource("1_y8roq")
@@ -21,6 +118,22 @@ centered = false
 [node name="Forest" type="Sprite2D" parent="." unique_id=1552460465]
 position = Vector2(5212, -324)
 texture = ExtResource("2_nnho3")
+
+[node name="moving platform" parent="." unique_id=309944544 instance=ExtResource("10_1xc3i")]
+position = Vector2(3368.0002, 366)
+scale = Vector2(0.625, 0.625)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="moving platform" unique_id=1925245831]
+libraries/ = SubResource("AnimationLibrary_yi7jp")
+autoplay = &"move"
+
+[node name="moving platform2" parent="." unique_id=177567354 instance=ExtResource("10_1xc3i")]
+position = Vector2(3263, 222)
+scale = Vector2(0.59999996, 0.27999997)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="moving platform2" unique_id=528061793]
+libraries/ = SubResource("AnimationLibrary_bdgjk")
+autoplay = &"new_animation"
 
 [node name="goomba_slime" parent="." unique_id=1742487468 instance=ExtResource("3_u8bvf")]
 position = Vector2(1038, 430)
@@ -56,21 +169,6 @@ scale = Vector2(0.05, 0.05)
 build_mode = 1
 polygon = PackedVector2Array(3422, 0, 3423, -95, 3388, -125, 3386, -152, 3395, -154, 3490, -127, 3495, -101, 3642, -100, 3651, 70)
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1694936471]
-position = Vector2(46, -92.2)
-scale = Vector2(16.8, 1.9200001)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=319211310]
-scale = Vector2(4.8, 4.8)
-shape = SubResource("RectangleShape2D_sfpqe")
-
-[node name="ColorRect" type="ColorRect" parent="Area2D/CollisionShape2D" unique_id=1750629601]
-offset_left = -9.791666
-offset_top = -30.416666
-offset_right = 30.208334
-offset_bottom = 9.583334
-color = Color(0.09803922, 0.11372549, 0.1254902, 1)
-
 [node name="killzone" parent="." unique_id=1217472498 instance=ExtResource("5_4k873")]
 position = Vector2(433.00003, 569)
 scale = Vector2(10.56, 1)
@@ -86,7 +184,7 @@ scale = Vector2(41.773537, 1)
 [node name="swampcollision" parent="." unique_id=161433262 instance=ExtResource("7_takkc")]
 
 [node name="character 1" parent="." unique_id=717314733 instance=ExtResource("3_nnho3")]
-position = Vector2(28, 505)
+position = Vector2(29.000002, 504.00003)
 scale = Vector2(0.3, 0.3)
 
 [node name="Camera2D" type="Camera2D" parent="character 1" unique_id=1456361953]
@@ -105,3 +203,19 @@ texture = ExtResource("8_w2ye6")
 [node name="goomba_slime3" parent="." unique_id=178318584 instance=ExtResource("3_u8bvf")]
 position = Vector2(3458, 561)
 scale = Vector2(0.06, 0.06)
+
+[node name="CHANGESCENETOFOREST" type="Area2D" parent="." unique_id=801233810]
+position = Vector2(3430, -173)
+script = ExtResource("11_n2b5l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CHANGESCENETOFOREST" unique_id=1093794385]
+shape = SubResource("RectangleShape2D_xqa5d")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1814938893]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1764160370]
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_sfpqe")
+
+[connection signal="body_entered" from="CHANGESCENETOFOREST" to="goomba_slime" method="_on_changescenetoforest_body_entered"]
+[connection signal="body_entered" from="CHANGESCENETOFOREST" to="CHANGESCENETOFOREST" method="_on_body_entered"]

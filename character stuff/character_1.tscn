@@ -2,27 +2,74 @@
 
 [ext_resource type="Script" uid="uid://dikb4fj32184m" path="res://character stuff/character_1.gd" id="1_v3s2f"]
 [ext_resource type="Texture2D" uid="uid://b6if5dbacwuo7" path="res://sprites/running/0001.png" id="2_3vg3n"]
+[ext_resource type="Texture2D" uid="uid://43bwnrtf8oux" path="res://sprites/crouch/0003.png" id="2_dck4v"]
 [ext_resource type="Texture2D" uid="uid://ix0vqehvtfde" path="res://sprites/idle/0001.png" id="2_pj2fo"]
 [ext_resource type="Texture2D" uid="uid://but13ufikmolh" path="res://sprites/running/0002.png" id="3_7la7b"]
+[ext_resource type="Texture2D" uid="uid://b5lnrcg512w58" path="res://sprites/crouch/0004.png" id="3_7x0gp"]
 [ext_resource type="Texture2D" uid="uid://bljiymgq7bxc2" path="res://sprites/idle/0002.png" id="3_v2kga"]
 [ext_resource type="Texture2D" uid="uid://chh6vmxa0icc1" path="res://sprites/idle/0003.png" id="4_0yx4j"]
 [ext_resource type="Texture2D" uid="uid://xd514gamkytf" path="res://sprites/running/0003.png" id="4_nflfc"]
+[ext_resource type="Texture2D" uid="uid://u1t16ias1b01" path="res://sprites/crouch/0005.png" id="4_nwjhc"]
 [ext_resource type="Texture2D" uid="uid://wesheru4mrip" path="res://sprites/idle/0004.png" id="5_lq4lu"]
+[ext_resource type="Texture2D" uid="uid://biavvv65irkps" path="res://sprites/crouch/0006.png" id="5_lun6g"]
 [ext_resource type="Texture2D" uid="uid://dfob872fs1kx3" path="res://sprites/running/0004.png" id="5_pj2fo"]
+[ext_resource type="Texture2D" uid="uid://dvurbg5prhnyg" path="res://sprites/crouch/0007.png" id="6_1vj5n"]
+[ext_resource type="Texture2D" uid="uid://bmhiyh0gkw0k6" path="res://sprites/jump/0001.png" id="6_egx8s"]
 [ext_resource type="Texture2D" uid="uid://b7fo4cj6iavy4" path="res://sprites/running/0005.png" id="6_v2kga"]
 [ext_resource type="Texture2D" uid="uid://u3f2ysahvom8" path="res://sprites/running/0006.png" id="7_0yx4j"]
+[ext_resource type="Texture2D" uid="uid://dsvwjogmvlx3w" path="res://sprites/jump/0002.png" id="7_ak7fd"]
+[ext_resource type="Texture2D" uid="uid://r6d4seu1ll8k" path="res://sprites/crouch/0008.png" id="7_h2o1o"]
 [ext_resource type="Texture2D" uid="uid://cgbhar2m6arae" path="res://sprites/running/0007.png" id="8_lq4lu"]
+[ext_resource type="Texture2D" uid="uid://b2k3k4n5rw72y" path="res://sprites/jump/0003.png" id="8_rwmn8"]
+[ext_resource type="Texture2D" uid="uid://den4h5a4y6b6t" path="res://sprites/crouch/0009.png" id="8_y01pp"]
+[ext_resource type="Texture2D" uid="uid://bfvs2meu251du" path="res://sprites/crouch/0010.png" id="9_4uxbd"]
+[ext_resource type="Texture2D" uid="uid://mio6hw68p0an" path="res://sprites/jump/0004.png" id="9_a3m1k"]
 [ext_resource type="Texture2D" uid="uid://clko7qldlt78l" path="res://sprites/running/0008.png" id="9_y7ivx"]
 [ext_resource type="Texture2D" uid="uid://d1hrv6dfht68h" path="res://sprites/running/0009.png" id="10_ai262"]
+[ext_resource type="Texture2D" uid="uid://0i0kt0kgn6ud" path="res://sprites/jump/0005.png" id="10_mngvn"]
+[ext_resource type="Texture2D" uid="uid://b35riwlf2oxlw" path="res://sprites/jump/0006.png" id="11_53m1w"]
 [ext_resource type="Texture2D" uid="uid://brt6oyja1d554" path="res://sprites/running/0010.png" id="11_hv4ec"]
+[ext_resource type="Texture2D" uid="uid://1ml0yhk2llbq" path="res://sprites/jump/0007.png" id="12_6k1ju"]
 [ext_resource type="Texture2D" uid="uid://dfvpdurfj2vy6" path="res://sprites/running/0011.png" id="12_vf262"]
+[ext_resource type="Texture2D" uid="uid://ktvqau22yfkr" path="res://sprites/jump/0008.png" id="13_26lvn"]
 [ext_resource type="Texture2D" uid="uid://klxcsxk8g5e0" path="res://sprites/running/0012.png" id="13_ykhe8"]
+[ext_resource type="Texture2D" uid="uid://bk644ar2f3gfm" path="res://sprites/jump/0009.png" id="14_dck4v"]
+[ext_resource type="Texture2D" uid="uid://dm0mm8rdrb6yg" path="res://sprites/jump/0010.png" id="15_7x0gp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vl3lj"]
 size = Vector2(104, 93)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_sfpqe"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dck4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7x0gp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_nwjhc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_lun6g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1vj5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_h2o1o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_y01pp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4uxbd")
+}],
+"loop": 1,
+"name": &"crouch",
+"speed": 7.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("2_pj2fo")
@@ -39,6 +86,41 @@ animations = [{
 "loop": 1,
 "name": &"idle",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_egx8s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ak7fd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rwmn8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_a3m1k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_mngvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_53m1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_6k1ju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_26lvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_dck4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7x0gp")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 14.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -88,6 +170,7 @@ size = Vector2(84, 215)
 [node name="character 1" type="CharacterBody2D" unique_id=717314733]
 collision_layer = 3
 script = ExtResource("1_v3s2f")
+coyote_time = 0.15
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1746180011]
 monitoring = false
@@ -97,12 +180,13 @@ position = Vector2(-6, 8)
 shape = SubResource("RectangleShape2D_vl3lj")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=42875086]
-position = Vector2(1.9073486e-06, 2)
+position = Vector2(13, 6)
 scale = Vector2(0.56, 0.56)
 sprite_frames = SubResource("SpriteFrames_sfpqe")
-animation = &"running"
-frame_progress = 0.44691157
+animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1045071322]
-position = Vector2(-8, 16.5)
+position = Vector2(0, 17)
 shape = SubResource("RectangleShape2D_sfpqe")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1948275597]
