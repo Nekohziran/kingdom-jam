@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://f4ufmxnchp5f"]
+
+[ext_resource type="Texture2D" uid="uid://ca6lgtga74qxe" path="res://sprites/main menu button.png" id="1_0bpdh"]
+[ext_resource type="Script" uid="uid://tmdbb2lmrht7" path="res://scenes/credits.gd" id="1_2ckv8"]
+
+[node name="credits" type="Node2D" unique_id=721129835]
+script = ExtResource("1_2ckv8")
+
+[node name="MainMenuButton" type="Sprite2D" parent="." unique_id=1090887883]
+position = Vector2(580, 305)
+scale = Vector2(6.4757276, 18.433891)
+texture = ExtResource("1_0bpdh")
+
+[node name="Control" type="Control" parent="." unique_id=888192066]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Control" unique_id=1031464270]
+layout_mode = 0
+offset_left = 385.0
+offset_top = 17.0
+offset_right = 606.0
+offset_bottom = 404.0
+scale = Vector2(1.6000003, 1.6000003)
+text = "STORY FINDER
+Biraz Ezgi Atayeter
+Nazlı Nehir Kozan
+
+PROGRAMMER
+Nazlı Nehir Kozan
+
+BACKSTORY ANIMATIC
+Nazlı Nehir Kozan
+
+ENDING ANIMATIC
+Biray Ezgi Atayeter
+
+LITERALLY EVERYTHING ELSE
+Biray Ezgi Atayeter"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Control" unique_id=1927020900]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+scale = Vector2(3.3600008, 3.3600008)
+text = "BACK"
+
+[connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]

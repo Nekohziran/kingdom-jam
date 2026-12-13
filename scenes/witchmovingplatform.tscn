@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cgfgknlghutud"]
+
+[ext_resource type="Texture2D" uid="uid://crpw5be6l88mm" path="res://BG/witch_hut_chunk22.png" id="1_gk2xg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
+size = Vector2(235, 57)
+
+[node name="witchmovingplatform" type="AnimatableBody2D" unique_id=314653303]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1877236784]
+texture = ExtResource("1_gk2xg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=254863391]
+position = Vector2(3, 6.5)
+rotation = -0.00998078
+shape = SubResource("RectangleShape2D_sfpqe")

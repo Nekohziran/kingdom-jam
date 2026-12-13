@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://der5cx3230k2c"]
+
+[ext_resource type="Script" uid="uid://c7okkn00re3qv" path="res://scenes/ending.gd" id="1_mqjok"]
+[ext_resource type="Texture2D" uid="uid://bvurv2gb1t7ci" path="res://sprites/ending/0001.png" id="2_jc8es"]
+[ext_resource type="Texture2D" uid="uid://dotg7n6vgs3xp" path="res://sprites/ending/0002.png" id="3_1snb8"]
+[ext_resource type="Texture2D" uid="uid://c8kirswo0nws0" path="res://sprites/ending/0003.png" id="4_7g6bj"]
+[ext_resource type="Texture2D" uid="uid://cikp78ff7prnn" path="res://sprites/ending/0004.png" id="5_vlhxo"]
+[ext_resource type="Texture2D" uid="uid://besrky7gdinp" path="res://sprites/ending/0005.png" id="6_oo1ka"]
+[ext_resource type="Texture2D" uid="uid://bmwvgt4yq4jj" path="res://sprites/ending/0006.png" id="7_6xka3"]
+[ext_resource type="Texture2D" uid="uid://6pct57e6r7mc" path="res://sprites/ending/0007.png" id="8_o0gjd"]
+[ext_resource type="Texture2D" uid="uid://7uc3hxcmtccm" path="res://sprites/ending/0008.png" id="9_wa3o5"]
+[ext_resource type="Texture2D" uid="uid://v6g62nutitd1" path="res://sprites/ending/0009.png" id="10_chs02"]
+[ext_resource type="Texture2D" uid="uid://clnxqng2ythsh" path="res://sprites/ending/0010.png" id="11_gyrd3"]
+[ext_resource type="Texture2D" uid="uid://wu4vokcvij8r" path="res://sprites/ending/0011.png" id="12_whvcr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sfpqe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_jc8es")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1snb8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_7g6bj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_vlhxo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_oo1ka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6xka3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_o0gjd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_wa3o5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_chs02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_gyrd3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_whvcr")
+}],
+"loop": 0,
+"name": &"ending",
+"speed": 0.8
+}]
+
+[node name="ending" type="Node2D" unique_id=908971191]
+script = ExtResource("1_mqjok")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1699877264]
+sprite_frames = SubResource("SpriteFrames_sfpqe")
+animation = &"ending"
+autoplay = "ending"
+centered = false
+
+[node name="Control" type="Control" parent="." unique_id=1516600017]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="Control" unique_id=1400088563]
+layout_mode = 0
+offset_left = 1080.0
+offset_top = 600.0
+offset_right = 1127.0
+offset_bottom = 631.0
+scale = Vector2(1.4, 1.4)
+text = "QUIT"
+
+[connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]

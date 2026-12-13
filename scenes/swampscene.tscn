@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://cs7cw6n1bstd6" path="res://BG/swamp_tahta.png" id="8_w2ye6"]
 [ext_resource type="PackedScene" uid="uid://ylclix8vbef1" path="res://scenes/moving_platform.tscn" id="10_1xc3i"]
 [ext_resource type="Script" uid="uid://denvjbd6xli3" path="res://scenes/changescenetoforest.gd" id="11_n2b5l"]
+[ext_resource type="Texture2D" uid="uid://ch650ruvuuh3u" path="res://BG/swampforest_collision.png" id="12_yi7jp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sfpqe"]
 
@@ -101,6 +102,7 @@ position = Vector2(46, -92.2)
 scale = Vector2(16.8, 1.9200001)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=319211310]
+position = Vector2(26.84524, 0.10416507)
 scale = Vector2(4.8, 4.8)
 shape = SubResource("RectangleShape2D_sfpqe")
 
@@ -217,6 +219,10 @@ shape = SubResource("RectangleShape2D_xqa5d")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1764160370]
 rotation = 1.5707964
 shape = SubResource("WorldBoundaryShape2D_sfpqe")
+
+[node name="SwampforestCollision" type="Sprite2D" parent="." unique_id=1700227116]
+position = Vector2(3322, -15)
+texture = ExtResource("12_yi7jp")
 
 [connection signal="body_entered" from="CHANGESCENETOFOREST" to="goomba_slime" method="_on_changescenetoforest_body_entered"]
 [connection signal="body_entered" from="CHANGESCENETOFOREST" to="CHANGESCENETOFOREST" method="_on_body_entered"]

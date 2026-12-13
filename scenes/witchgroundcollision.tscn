@@ -2,6 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://cjrxijdyyioue" path="res://BG/witch hut.png" id="1_oygwu"]
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_sfpqe"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_qosno"]
+
 [node name="witchgroundcollision" type="StaticBody2D" unique_id=244724981]
 
 [node name="WitchHut" type="Sprite2D" parent="." unique_id=130640061]
@@ -14,14 +18,14 @@ polygon = PackedVector2Array(25, 648, 110, 600, 145, 609, 190, 576, 294, 567, 37
 
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="." unique_id=552281455]
 build_mode = 1
-polygon = PackedVector2Array(849, 650, 851, 571, 837, 583, 838, 562, 868, 530, 950, 526, 1011, 484, 1018, 443, 1106, 421, 1135, 390, 1133, 178, 1101, 158, 1009, 149, 1006, 251, 985, 131, 1272, 139, 1352, 225, 1390, 239, 1413, 268, 1420, 377, 1439, 681)
+polygon = PackedVector2Array(849, 650, 851, 571, 837, 583, 838, 562, 869, 517, 950, 514, 1006, 475, 1020, 429, 1106, 421, 1135, 390, 1133, 178, 1101, 158, 1009, 149, 1006, 251, 984, 124, 1293, 122, 1352, 225, 1390, 239, 1413, 268, 1420, 377, 1439, 681)
 
 [node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="." unique_id=800160072]
 build_mode = 1
 polygon = PackedVector2Array(-2, 378, 52, 345, 113, 344, 107, 316, 159, 307, 197, 307, 228, 262, 229, 250, 265, 266, 361, 208, 346, 179, 380, 153, 413, 135, 391, 99, 461, 75, 455, -14, -25, -37)
 
 [node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="." unique_id=1860589211]
-polygon = PackedVector2Array(770, 317, 950, 312, 954, 318, 911, 369, 794, 373, 767, 324)
+polygon = PackedVector2Array(770, 317, 951, 315, 950, 324, 911, 369, 794, 373, 767, 324)
 
 [node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="." unique_id=471947076]
 build_mode = 1
@@ -51,3 +55,11 @@ polygon = PackedVector2Array(2126, 340, 2110, 283, 2216, 246, 2233, 268, 2204, 3
 
 [node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="." unique_id=609053471]
 polygon = PackedVector2Array(2311, 207, 2284, 126, 2378, 149, 2321, 206)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=687914638]
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_sfpqe")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=117443567]
+rotation = 3.1415927
+shape = SubResource("WorldBoundaryShape2D_qosno")

@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://b2fufw6e3r0je"]
+
+[ext_resource type="Script" uid="uid://df8pe1bf2dmn8" path="res://scenes/mainmenuscene.gd" id="1_0vmsi"]
+[ext_resource type="Texture2D" uid="uid://ca6lgtga74qxe" path="res://sprites/main menu button.png" id="1_af64b"]
+[ext_resource type="Texture2D" uid="uid://dreybe1n68jug" path="res://BG/main_menu.png" id="1_x3fhf"]
+
+[node name="mainmenuscene" type="Node2D" unique_id=364157917]
+script = ExtResource("1_0vmsi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1714974885]
+texture = ExtResource("1_x3fhf")
+centered = false
+
+[node name="buttonmanager" type="Control" parent="." unique_id=469628256]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Start" type="TextureButton" parent="buttonmanager" unique_id=193724862]
+layout_mode = 0
+offset_left = 555.0
+offset_top = 229.0
+offset_right = 939.0
+offset_bottom = 347.0
+texture_normal = ExtResource("1_af64b")
+
+[node name="Label" type="Label" parent="buttonmanager/Start" unique_id=793498499]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 41.0
+offset_right = 198.0
+offset_bottom = 64.0
+scale = Vector2(1.56, 1.56)
+text = "START"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Quit" type="TextureButton" parent="buttonmanager" unique_id=1857666980]
+layout_mode = 0
+offset_left = 554.0
+offset_top = 301.0
+offset_right = 938.0
+offset_bottom = 419.0
+texture_normal = ExtResource("1_af64b")
+
+[node name="Label" type="Label" parent="buttonmanager/Quit" unique_id=405289662]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 41.0
+offset_right = 200.0
+offset_bottom = 64.0
+scale = Vector2(1.52, 1.52)
+text = "QUIT"
+
+[node name="credits" type="TextureButton" parent="buttonmanager" unique_id=835023547]
+layout_mode = 0
+offset_left = 554.0
+offset_top = 373.0
+offset_right = 938.0
+offset_bottom = 491.0
+texture_normal = ExtResource("1_af64b")
+
+[node name="Label" type="Label" parent="buttonmanager/credits" unique_id=205253165]
+layout_mode = 0
+offset_left = 143.0
+offset_top = 43.0
+offset_right = 207.0
+offset_bottom = 66.0
+scale = Vector2(1.44, 1.44)
+text = "CREDITS"
+
+[node name="keyubind" type="TextureButton" parent="buttonmanager" unique_id=883453143]
+layout_mode = 0
+offset_left = 554.0
+offset_top = 443.0
+offset_right = 930.0
+offset_bottom = 553.0
+texture_normal = ExtResource("1_af64b")
+
+[node name="Label" type="Label" parent="buttonmanager/keyubind" unique_id=1201128888]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 42.0
+offset_right = 216.0
+offset_bottom = 65.0
+scale = Vector2(1.4169414, 1.4169414)
+text = "KEYBINDS"
+
+[connection signal="pressed" from="buttonmanager/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="buttonmanager/Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="buttonmanager/credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="buttonmanager/keyubind" to="." method="_on_keyubind_pressed"]

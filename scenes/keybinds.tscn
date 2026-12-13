@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://6wemfk85jx0t"]
+
+[ext_resource type="Texture2D" uid="uid://ca6lgtga74qxe" path="res://sprites/main menu button.png" id="1_at4y3"]
+[ext_resource type="Script" uid="uid://blif6iumprhsj" path="res://scenes/keybinds.gd" id="1_wcb4j"]
+
+[node name="KEYBINDS" type="Node2D" unique_id=1920693852]
+script = ExtResource("1_wcb4j")
+
+[node name="MainMenuButton" type="Sprite2D" parent="." unique_id=2021354188]
+position = Vector2(556, 318)
+scale = Vector2(3.906177, 14.012771)
+texture = ExtResource("1_at4y3")
+
+[node name="Control" type="Control" parent="." unique_id=436132889]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="Control" unique_id=45543919]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+scale = Vector2(3.9999986, 3.9999986)
+text = "BACK"
+
+[node name="Label" type="Label" parent="Control" unique_id=85593705]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 158.0
+offset_right = 105.0
+offset_bottom = 259.0
+scale = Vector2(3.5612977, 3.5612977)
+text = "PLAYER 1
+right (d)
+left (a)
+shoot (e)"
+
+[node name="Label2" type="Label" parent="Control" unique_id=2133413042]
+layout_mode = 0
+offset_left = 503.0
+offset_top = 158.0
+offset_right = 671.0
+offset_bottom = 259.0
+scale = Vector2(3.5612977, 3.5612977)
+text = "PLAYER 2
+jump (up button)
+crouch (down button)
+aim (mouse cursor)"
+
+[connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]
