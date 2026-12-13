@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c4krhxp8eho2m"]
+
+[ext_resource type="Texture2D" uid="uid://cjrxijdyyioue" path="res://BG/witch hut.png" id="1_ggtvx"]
+[ext_resource type="PackedScene" uid="uid://d1pgck1frmkg0" path="res://scenes/witchgroundcollision.tscn" id="1_ouarc"]
+[ext_resource type="PackedScene" uid="uid://dvokd5b6xex3x" path="res://scenes/checkpoint.tscn" id="2_bbc2e"]
+[ext_resource type="PackedScene" uid="uid://dyatjiiax0vx4" path="res://character stuff/character_1.tscn" id="3_bbc2e"]
+[ext_resource type="Texture2D" uid="uid://d3t462etburfj" path="res://BG/kolonlar ve dikenler.png" id="5_m8hms"]
+
+[node name="witchhutscene" type="Node2D" unique_id=222727711]
+
+[node name="witchgroundcollision" parent="." unique_id=244724981 instance=ExtResource("1_ouarc")]
+
+[node name="WitchHut" type="Sprite2D" parent="." unique_id=1967547256]
+texture = ExtResource("1_ggtvx")
+centered = false
+
+[node name="checkpoint" parent="." unique_id=311081571 instance=ExtResource("2_bbc2e")]
+position = Vector2(221, 534)
+scale = Vector2(0.05, 0.05)
+
+[node name="character 1" parent="." unique_id=717314733 instance=ExtResource("3_bbc2e")]
+position = Vector2(221, 525)
+scale = Vector2(0.3, 0.3)
+
+[node name="Camera2D" type="Camera2D" parent="character 1" unique_id=2085118502]
+limit_left = 0
+limit_top = 0
+limit_right = 4000
+limit_bottom = 648
+
+[node name="KolonlarVeDikenler" type="Sprite2D" parent="." unique_id=1471493304]
+texture = ExtResource("5_m8hms")
+centered = false

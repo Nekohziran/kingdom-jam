@@ -13,7 +13,7 @@ config_version=5
 config/name="kingdom jam"
 run/main_scene="uid://ds6l1sdmn1bjf"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://dowlnnki1e3t8"
 
 [autoload]
 

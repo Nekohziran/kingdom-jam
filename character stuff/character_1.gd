@@ -38,6 +38,16 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("shoot"):
 		shoot()
 		
+	if Input.is_action_pressed("crouch"):
+		animated_sprite_2d.play("crouch")
+		$CollisionShape2D.shape.size.y= 110
+		$CollisionShape2D.position.y= 64
+		$AnimatedSprite2D.scale =Vector2(0.45,0.45)
+	else:
+			$AnimatedSprite2D.scale =Vector2(0.56,0.56)
+			$CollisionShape2D.shape.size.y= 219
+			$CollisionShape2D.position.y= 17
+		
 
 func shoot():
 	var bullet = bullet_scene.instantiate()

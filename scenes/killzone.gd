@@ -6,3 +6,7 @@ func _on_body_entered(_body):
 
 func die():
 	Gamemanager.respawn_player()
+
+
+func _on_area_2d_4_body_entered(body: Node2D) -> void:
+	pass # Replace with function body.

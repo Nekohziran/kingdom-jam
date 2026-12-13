@@ -205,7 +205,8 @@ position = Vector2(3458, 561)
 scale = Vector2(0.06, 0.06)
 
 [node name="CHANGESCENETOFOREST" type="Area2D" parent="." unique_id=801233810]
-position = Vector2(3430, -173)
+position = Vector2(3470.0002, -188)
+scale = Vector2(3.471862, 4.7599974)
 script = ExtResource("11_n2b5l")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CHANGESCENETOFOREST" unique_id=1093794385]

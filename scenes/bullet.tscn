@@ -6,7 +6,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_qosno"]
 
 [node name="bullet" type="Area2D" unique_id=1025535291]
-scale = Vector2(0.185, 0.185)
+scale = Vector2(0.09, 0.09)
 script = ExtResource("1_y25gk")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2091279420]
